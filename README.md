@@ -22,7 +22,7 @@
 <h2 align="left">Stats</h2>
 
 <div align="center">
-  <img src="https://github-readme-stats-nine-lime-78.vercel.app/api?username=tpc-pascal&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1" height="150" alt="stats graph" />
+  <img src="https://github-stats-extended-mu-umber.vercel.app/api?username=tpc-pascal&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1" height="150" alt="stats graph" />
 </div>
 
 

@@ -17,8 +17,8 @@
 | <img src="https://github.com/skills.png?size=100" width="100"> | [**skills**](https://github.com/tpc-pascal/skills) | No description |
 | <img src="https://raw.githubusercontent.com/tpc-pascal/pascLLM/main/assets/logo.svg" width="100"> | [**pascLLM**](https://github.com/tpc-pascal/pascLLM) | Minimal free LLM API reference with manual Actions entry |
 | <img src="https://github.com/pascBrain.png?size=100" width="100"> | [**pascBrain**](https://github.com/tpc-pascal/pascBrain) | No description |
-| <img src="https://github.com/folio.png?size=100" width="100"> | [**folio**](https://github.com/tpc-pascal/folio) | A virtual bookshelf and PDF reader, built on Gradio. |
-| <img src="https://github.com/drawlog.png?size=100" width="100"> | [**drawlog**](https://github.com/tpc-pascal/drawlog) | Record Vietlott tickets, number combinations, draw dates, and prizes in a lightweight personal ledger. |
+| <img src="https://raw.githubusercontent.com/tpc-pascal/folio/main/assets/logo.svg" width="100"> | [**folio**](https://github.com/tpc-pascal/folio) | A virtual bookshelf and PDF reader, built on Gradio. |
+| <img src="https://raw.githubusercontent.com/tpc-pascal/drawlog/main/assets/logo.svg" width="100"> | [**drawlog**](https://github.com/tpc-pascal/drawlog) | Record Vietlott tickets, number combinations, draw dates, and prizes in a lightweight personal ledger. |
 <!--PINNED:END-->
 <h2 align="left">Stats</h2>
 

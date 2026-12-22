@@ -14,7 +14,7 @@
 | Logo | Repo | Description |
 |:---|:---|:---|
 | <img src="https://github.com/tpc-pascal.png?size=100" width="100"> | [**tpc-pascal**](https://github.com/tpc-pascal/tpc-pascal) | Central home of tpc-pascal |
-| <img src="https://raw.githubusercontent.com/tpc-pascal/extensions/main/assets/logo.svg" width="100"> | [**extensions**](https://github.com/tpc-pascal/extensions) | Shared extensions: skills, plugins, prompts, MCP servers, mods and commands for AI agents |
+| <img src="https://raw.githubusercontent.com/tpc-pascal/extensions/main/assets/logo.svg" width="100"> | [**extensions**](https://github.com/tpc-pascal/extensions) | Shared, platform-neutral extensions for AI agents and developer tools. |
 | <img src="https://raw.githubusercontent.com/tpc-pascal/folio/main/assets/logo.svg" width="100"> | [**folio**](https://github.com/tpc-pascal/folio) | A virtual bookshelf and PDF reader, built on Gradio. |
 | <img src="https://raw.githubusercontent.com/tpc-pascal/drawlog/main/assets/logo.svg" width="100"> | [**drawlog**](https://github.com/tpc-pascal/drawlog) | Record Vietlott tickets, number combinations, draw dates, and prizes in a lightweight personal ledger. |
 <!--PINNED:END-->
